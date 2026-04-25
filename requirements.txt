@@ -1,0 +1,14 @@
+# Smart Search Assistant — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Browser automation
+playwright>=1.42.0
+
+# Environment variable loading
+python-dotenv>=1.0.0
+
+# Desktop notifications (optional but recommended)
+plyer>=2.1.0
+
+# Optional: LLM-based query generation (only needed if OPENAI_API_KEY is set)
+# openai>=1.25.0
